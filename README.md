@@ -3,7 +3,9 @@
 Étudiant en **BTS SIO option SLAM** (développement d'applications). Je construis des applications complètes, utilisées pour de vrai :
 web, bureau et automatisation.
 
-🎯 **Je recherche un stage, puis une alternance en développement.**
+🌐 **Portfolio : [mohamed-ali-akir.github.io/Portfolio](https://mohamed-ali-akir.github.io/Portfolio/)** · [LinkedIn](https://www.linkedin.com/in/mohamed-ali-akir)
+
+🎯 **Stage de 2e année trouvé (du 4 janvier au 12 février 2027), je recherche ensuite une alternance en développement.**
 
 ## Stack
 
