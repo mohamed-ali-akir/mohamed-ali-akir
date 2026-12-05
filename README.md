@@ -33,6 +33,8 @@ Veille technologique automatisée : collecte quotidienne de 14 sources, résumé
 
 ### [Triage](https://github.com/mohamed-ali-akir/triage)
 
+![File des tickets de Triage en mode démo (données fictives) : tickets en attente de validation, avec la suggestion de l'IA](assets/triage-file.png)
+
 Helpdesk interne : les salariés déclarent leurs incidents, une IA propose une catégorie, une priorité et une réponse, et un technicien valide toujours.
 **Pile :** Laravel · Livewire · Sanctum · Kotlin (Android) · pas de démo en ligne, [instructions d'essai en local](https://github.com/mohamed-ali-akir/triage#readme)
 
@@ -40,13 +42,13 @@ Helpdesk interne : les salariés déclarent leurs incidents, une IA propose une 
 
 ## Autres projets
 
-| Projet | Description | Stack | Lien |
-|---|---|---|---|
-| [**Warehouse Optimizer**](https://github.com/mohamed-ali-akir/Warehouse-Optimizer) | Optimise la préparation de commandes en entrepôt : trajets raccourcis de 51,6 %, prévision de la demande à 14 jours convertie en nombre de préparateurs | Python · OR-Tools · LightGBM · FastAPI · Vue 3 · Docker · Azure | [README](https://github.com/mohamed-ali-akir/Warehouse-Optimizer#readme) |
-| [**Efface-moi**](https://github.com/mohamed-ali-akir/efface-moi) | Aide à faire supprimer ses données personnelles en ligne : lettre RGPD générée, envoi, suivi du délai légal, dossier CNIL | Laravel · React · TypeScript · MySQL | [README](https://github.com/mohamed-ali-akir/efface-moi#readme) |
-| [**LoL Companion**](https://github.com/mohamed-ali-akir/lol-companion) | Application de bureau pour League of Legends : stats, builds d'après les vraies données, overlay en jeu, mises à jour auto | Electron · JavaScript | [⬇ Télécharger](https://github.com/mohamed-ali-akir/lol-companion/releases/latest) |
-| [**LoL Coach IA**](https://github.com/mohamed-ali-akir/lol-coach-ia) | Coach pour League of Legends : modèles entraînés sur de vraies parties classées, diagnostic par rôle et par rang, analyse des morts à la minute près | Python · scikit-learn · SQLAlchemy · FastAPI | [README](https://github.com/mohamed-ali-akir/lol-coach-ia#readme) |
-| [**Hwei**](https://github.com/mohamed-ali-akir/hwei) | Assistant personnel vocal : agenda Google, Gmail, IA locale (Ollama) ou Claude, sur PC et iPhone | Spring Boot · Tauri · React · SwiftUI | [README](https://github.com/mohamed-ali-akir/hwei#readme) |
-| [**Infotools**](https://github.com/mohamed-ali-akir/infotools) | CRM pour commerciaux (épreuve BTS) : clients, rendez-vous, achats, API et connexion Active Directory | Laravel · Sanctum · LDAPS | [README](https://github.com/mohamed-ali-akir/infotools#readme) |
-| [**Géométrie**](https://github.com/mohamed-ali-akir/app-geometry-kids) | Application éducative pour enfants : aires et périmètres, XP, badges, mode aventure | C# · WPF · .NET 8 | [README](https://github.com/mohamed-ali-akir/app-geometry-kids#readme) |
-| [**JobPilot**](https://github.com/mohamed-ali-akir/jobpilot) | Projet de cours : offres d'emploi, entreprises et candidats, avec rôles et droits d'accès | Laravel · Blade | [README](https://github.com/mohamed-ali-akir/jobpilot#readme) |
+| Projet | Description | Stack | Preuve | Lien |
+|---|---|---|---|---|
+| [**Warehouse Optimizer**](https://github.com/mohamed-ali-akir/Warehouse-Optimizer) | Optimise la préparation de commandes en entrepôt : trajets raccourcis de 51,6 %, prévision de la demande à 14 jours convertie en nombre de préparateurs | Python · OR-Tools · LightGBM · FastAPI · Vue 3 · Docker · Azure | 283 tests Python (98,7 % de couverture) et 30 tests front | [README](https://github.com/mohamed-ali-akir/Warehouse-Optimizer#readme) |
+| [**Efface-moi**](https://github.com/mohamed-ali-akir/efface-moi) | Aide à faire supprimer ses données personnelles en ligne : lettre RGPD générée, envoi, suivi du délai légal, dossier CNIL | Laravel · React · TypeScript · MySQL | [Release v1.0.0](https://github.com/mohamed-ali-akir/efface-moi/releases/tag/v1.0.0) · 405 tests back, près de 100 tests front | [README](https://github.com/mohamed-ali-akir/efface-moi#readme) |
+| [**LoL Companion**](https://github.com/mohamed-ali-akir/lol-companion) | Application de bureau pour League of Legends : stats, builds d'après les vraies données, overlay en jeu, mises à jour auto | Electron · JavaScript | [Release v1.5.3](https://github.com/mohamed-ali-akir/lol-companion/releases/tag/v1.5.3) · 661 tests | [⬇ Télécharger](https://github.com/mohamed-ali-akir/lol-companion/releases/latest) |
+| [**LoL Coach IA**](https://github.com/mohamed-ali-akir/lol-coach-ia) | Coach pour League of Legends : modèles entraînés sur de vraies parties classées, diagnostic par rôle et par rang, analyse des morts à la minute près | Python · scikit-learn · SQLAlchemy · FastAPI | 560 tests | [README](https://github.com/mohamed-ali-akir/lol-coach-ia#readme) |
+| [**Hwei**](https://github.com/mohamed-ali-akir/hwei) | Assistant personnel vocal : agenda Google, Gmail, IA locale (Ollama) ou Claude, sur PC et iPhone | Spring Boot · Tauri · React · SwiftUI | | [README](https://github.com/mohamed-ali-akir/hwei#readme) |
+| [**Infotools**](https://github.com/mohamed-ali-akir/infotools) | CRM pour commerciaux (épreuve BTS) : clients, rendez-vous, achats, API et connexion Active Directory | Laravel · Sanctum · LDAPS | 130 tests | [README](https://github.com/mohamed-ali-akir/infotools#readme) |
+| [**Géométrie**](https://github.com/mohamed-ali-akir/app-geometry-kids) | Application éducative pour enfants : aires et périmètres, XP, badges, mode aventure | C# · WPF · .NET 8 | [Release v1.0.0](https://github.com/mohamed-ali-akir/app-geometry-kids/releases/tag/v1.0.0) · 152 tests | [README](https://github.com/mohamed-ali-akir/app-geometry-kids#readme) |
+| [**JobPilot**](https://github.com/mohamed-ali-akir/jobpilot) | Projet de cours : offres d'emploi, entreprises et candidats, avec rôles et droits d'accès | Laravel · Blade | | [README](https://github.com/mohamed-ali-akir/jobpilot#readme) |
