@@ -5,7 +5,7 @@ web, bureau et automatisation.
 
 🌐 **Portfolio : [mohamed-ali-akir.github.io/Portfolio](https://mohamed-ali-akir.github.io/Portfolio/)** · [LinkedIn](https://www.linkedin.com/in/mohamed-ali-akir)
 
-🎯 **Stage de 2e année trouvé (du 4 janvier au 12 février 2027), je recherche ensuite une alternance en développement.**
+🎯 **Stage de 2e année trouvé (du 4 janvier au 12 février 2027). Ensuite : une alternance en développement, avec l'objectif de poursuivre mes études en intelligence artificielle.**
 
 ## Stack
 
